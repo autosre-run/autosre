@@ -33,7 +33,7 @@
   ],
   "scripts": {
     "start": "node bin/autosre-mcp.mjs",
-    "test": "node --test test/"
+    "test": "node --test"
   },
   "dependencies": {
     "@modelcontextprotocol/client": "2.5.0",

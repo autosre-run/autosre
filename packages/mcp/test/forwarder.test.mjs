@@ -1,5 +1,5 @@
 // End-to-end check: host (stdio) → forwarder → fake Streamable HTTP server.
-// Run: node --test test/
+// Run: node --test
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createServer } from 'node:http';
