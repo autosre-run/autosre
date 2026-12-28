@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.tgz
+.npm/
+npm-debug.log*
+
+# secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+
+# editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+*.swp

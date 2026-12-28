@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.autosre-run/autosre",
+  "title": "AutoSRE",
+  "description": "Check incidents and deploy health, find the deploy behind an incident, and open revert PRs.",
+  "version": "0.1.0",
+  "websiteUrl": "https://autosre.run/docs/mcp",
+  "repository": {
+    "url": "https://github.com/autosre-run/autosre",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.autosre.run/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "AutoSRE API key sent as a Bearer token.",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {api_key}",
+          "variables": {
+            "api_key": {
+              "description": "AutoSRE API key from Settings → MCP & API keys.",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

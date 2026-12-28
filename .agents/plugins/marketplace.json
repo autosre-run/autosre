@@ -1,0 +1,21 @@
+{
+  "name": "autosre",
+  "interface": {
+    "displayName": "AutoSRE"
+  },
+  "plugins": [
+    {
+      "name": "autosre",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/autosre-run/autosre.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

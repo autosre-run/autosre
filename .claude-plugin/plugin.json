@@ -1,0 +1,15 @@
+{
+  "name": "autosre",
+  "displayName": "AutoSRE",
+  "version": "0.1.0",
+  "description": "SRE skills for PR reliability review, postmortems, log queries, CI triage, Kubernetes triage and incident command. Optional AutoSRE MCP server for incidents, deploy health and revert PRs.",
+  "author": {
+    "name": "AutoSRE",
+    "url": "https://autosre.run"
+  },
+  "homepage": "https://github.com/autosre-run/autosre#readme",
+  "repository": "https://github.com/autosre-run/autosre",
+  "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://autosre.run/privacy",
+  "keywords": ["sre", "incident", "postmortem", "observability", "kubernetes", "ci", "mcp"]
+}

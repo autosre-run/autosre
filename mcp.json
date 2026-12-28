@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "autosre": {
+      "type": "http",
+      "url": "https://mcp.autosre.run/mcp",
+      "headers": {
+        "Authorization": "Bearer ${AUTOSRE_API_KEY}"
+      }
+    }
+  }
+}

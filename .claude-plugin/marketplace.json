@@ -1,0 +1,19 @@
+{
+  "name": "autosre",
+  "owner": {
+    "name": "AutoSRE",
+    "url": "https://autosre.run"
+  },
+  "metadata": {
+    "description": "AutoSRE skills and MCP server for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "autosre",
+      "source": "./",
+      "description": "SRE skills (PR reliability review, postmortem, log query, CI triage, Kubernetes triage, incident commander) plus the optional AutoSRE MCP server.",
+      "category": "devops",
+      "tags": ["sre", "incident-response", "observability"]
+    }
+  ]
+}

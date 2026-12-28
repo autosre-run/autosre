@@ -1,0 +1,42 @@
+{
+  "name": "@autosre/mcp",
+  "version": "0.1.0",
+  "description": "AutoSRE MCP server for stdio hosts: forwards to the AutoSRE remote MCP endpoint with your API key.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "bin": {
+    "autosre-mcp": "bin/autosre-mcp.mjs"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "mcpName": "io.github.autosre-run/autosre",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/autosre-run/autosre.git",
+    "directory": "packages/mcp"
+  },
+  "homepage": "https://github.com/autosre-run/autosre#readme",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sre",
+    "incident",
+    "autosre"
+  ],
+  "scripts": {
+    "start": "node bin/autosre-mcp.mjs",
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.5.0",
+    "@modelcontextprotocol/server": "2.5.0"
+  }
+}

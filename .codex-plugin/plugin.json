@@ -1,0 +1,24 @@
+{
+  "name": "autosre",
+  "version": "0.1.0",
+  "description": "SRE skills for PR reliability review, postmortems, log queries, CI triage, Kubernetes triage and incident command, plus the optional AutoSRE MCP server.",
+  "author": {
+    "name": "AutoSRE",
+    "url": "https://autosre.run"
+  },
+  "homepage": "https://github.com/autosre-run/autosre#readme",
+  "repository": "https://github.com/autosre-run/autosre",
+  "license": "Apache-2.0",
+  "keywords": ["sre", "incident", "postmortem", "observability", "kubernetes", "ci", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AutoSRE",
+    "shortDescription": "SRE skills + incident MCP",
+    "longDescription": "Free SRE skills that work without an account: PR reliability review, blameless postmortems, log queries in eight dialects, CI triage, Kubernetes triage and incident command. Connect the AutoSRE MCP server with an API key for incidents, deploy health and revert pull requests.",
+    "developerName": "AutoSRE",
+    "category": "Developer Tools",
+    "capabilities": ["Read"],
+    "websiteURL": "https://autosre.run"
+  }
+}
